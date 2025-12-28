@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>Dashboard</h2>
+
+  <!-- SET GOALS -->
+  <h3>Set Fitness Goals</h3>
+  <input id="steps" type="number" placeholder="Daily Steps">
+  <input id="calories" type="number" placeholder="Calories Burn">
+  <input id="workouts" type="number" placeholder="Workouts / Week">
+  <button onclick="saveGoal()">Save Goal</button>
+
+  <!-- GOALS DASHBOARD -->
+  <h3>Your Goals</h3>
+  <button onclick="getGoals()">View Goals</button>
+  <ul id="goalList"></ul>
+
+  <!-- CHANGE PASSWORD -->
+  <h3>Change Password</h3>
+  <input id="newPassword" type="password" placeholder="New Password">
+  <button onclick="changePassword()">Change Password</button>
+
+  <!-- LOGOUT -->
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
